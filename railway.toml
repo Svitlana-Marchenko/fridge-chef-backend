@@ -1,0 +1,6 @@
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+startCommand = "java -jar build/libs/fridge-chef-0.0.1-SNAPSHOT.jar"
+healthcheckPath = "/health"

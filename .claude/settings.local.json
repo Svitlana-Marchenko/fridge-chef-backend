@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew compileKotlin 2>&1)",
+      "Bash(./gradlew compileKotlin --stacktrace)",
+      "Bash(./gradlew compileTestKotlin 2>&1)"
+    ]
+  }
+}
